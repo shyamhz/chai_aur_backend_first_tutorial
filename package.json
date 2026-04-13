@@ -1,0 +1,21 @@
+{
+  "name": "chai_backend",
+  "version": "1.0.0",
+  "description": "First tutorial from chai_aur_backend",
+  "keywords": [
+    "node",
+    "chai",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Shyamendra Hazra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
